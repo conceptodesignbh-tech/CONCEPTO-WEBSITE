@@ -500,3 +500,43 @@ h2{font-size:clamp(2.45rem,4.5vw,5rem);letter-spacing:-.052em;line-height:1.02}
 @media(max-width:760px){.catalogue-promo-layout{grid-template-columns:minmax(0,340px)}}
 
 .catalogue .section-heading h1{font-size:clamp(2.2rem,4.5vw,4.2rem)}
+
+/* Responsive adjustments for tablets and phones */
+.nowrap{white-space:nowrap}
+@media(max-width:900px){
+  .films .wrap{width:calc(100% - 2 * var(--gutter))}
+  .film-grid{grid-template-columns:minmax(0,1fr);width:min(100%,520px)}
+  .film-portrait{width:100%}
+  .film-portrait .film-stage{aspect-ratio:4/5}
+  .film-card:hover{translate:none}
+  .film-link,.film-toggle{min-height:44px}
+  .film-link{display:inline-flex;align-items:center}
+  #navigation-links.open{max-height:calc(100svh - var(--header));overflow-y:auto}
+  .brand{display:inline-flex;align-items:center;min-height:44px}
+  .footer address a,.footer-end a:last-child{display:flex;align-items:center;width:fit-content;min-height:44px}
+}
+@media(min-width:700px) and (max-width:1050px){
+  .work:not(.page-portfolio) .projects{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:900px){
+  .process-list h3{overflow-wrap:anywhere;hyphens:auto}
+}
+@media(max-width:540px){
+  .process-list li:last-child:nth-child(odd){grid-column:1/-1}
+  .hero h1{padding-inline:16px;margin-bottom:6px;text-wrap:balance}
+  /* Enlarge the villa on narrow screens; the light overlays scale with it */
+  .hero-figure{width:100%}
+  .welcome-art{width:144%;margin-left:-22%}
+  .catalogue-pages{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 12px}
+  .catalogue-actions,.catalogue-actions .button{width:100%;justify-content:center;text-align:center}
+  .catalogue-actions p{align-self:center}
+  .catalogue-promo-actions{flex-direction:column;align-items:stretch;text-align:center}
+  .catalogue-promo-actions .text-link{align-self:center}
+}
+/* Phones held sideways: keep the two films next to each other */
+@media(min-width:600px) and (max-width:900px) and (orientation:landscape){
+  .film-grid{grid-template-columns:minmax(0,256fr) minmax(0,81fr);gap:14px;width:100%}
+  .film-portrait .film-stage{aspect-ratio:9/16}
+  .film-caption{padding-inline:14px}
+  .film-progress{margin-inline:14px}
+}
