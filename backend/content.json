@@ -1,106 +1,6 @@
 {
   "projects": [
     {
-      "title": "Nammos Restaurant",
-      "category": "dining",
-      "location": "Amaala, Saudi Arabia",
-      "images": [
-        [
-          "nammos",
-          "Restaurant concept with sculpted ceilings and timber detailing",
-          1700,
-          850
-        ],
-        [
-          "nammos-restaurant-9-1",
-          "Nammos Restaurant, portfolio view 2",
-          498,
-          422
-        ],
-        [
-          "nammos-restaurant-9-2",
-          "Nammos Restaurant, portfolio view 3",
-          1100,
-          550
-        ],
-        [
-          "nammos-restaurant-9-3",
-          "Nammos Restaurant, portfolio view 4",
-          720,
-          360
-        ],
-        [
-          "nammos-detail",
-          "Restaurant entrance with a textured arch and olive trees",
-          990,
-          495
-        ],
-        [
-          "nammos-restaurant-11-5",
-          "Nammos Restaurant, portfolio view 6",
-          890,
-          445
-        ],
-        [
-          "nammos-restaurant-11-6",
-          "Nammos Restaurant, portfolio view 7",
-          890,
-          509
-        ]
-      ],
-      "id": "nammos-restaurant"
-    },
-    {
-      "title": "Hitachi",
-      "category": "commercial",
-      "location": "Industrial City, Saudi Arabia",
-      "images": [
-        [
-          "hitachi-office",
-          "Open-plan office with timber workstations and pendant lighting",
-          719,
-          479
-        ],
-        [
-          "hitachi-28-9",
-          "Hitachi, portfolio view 2",
-          989,
-          659
-        ],
-        [
-          "hitachi-30-11",
-          "Hitachi, portfolio view 3",
-          800,
-          533
-        ],
-        [
-          "hitachi-30-12",
-          "Hitachi, portfolio view 4",
-          890,
-          593
-        ],
-        [
-          "hitachi-30-13",
-          "Hitachi, portfolio view 5",
-          989,
-          659
-        ],
-        [
-          "hitachi-31-14",
-          "Hitachi, portfolio view 6",
-          989,
-          659
-        ],
-        [
-          "hitachi-31-15",
-          "Hitachi, portfolio view 7",
-          719,
-          479
-        ]
-      ],
-      "id": "hitachi"
-    },
-    {
       "title": "Al Warsan Hotel",
       "category": "hospitality",
       "location": "Dubai, UAE",
@@ -508,15 +408,11 @@
     {
       "title": "Handover & aftercare",
       "description": "We carry out final checks, close out the work and provide practical support after opening.",
-      "image": "nammos-detail",
-      "imageAlt": "Restaurant entrance with a textured arch"
+      "image": "al-nsr",
+      "imageAlt": "Café concept with mirrored arches and patterned seating"
     }
   ],
   "clients": [
-    {
-      "logo": "assets/client-hitachi.png",
-      "name": "Hitachi"
-    },
     {
       "logo": "assets/client-gs.png",
       "name": "GS E&C"
@@ -588,7 +484,7 @@
   ],
   "welcomeImage": "welcome-villa",
   "featuredProjectIds": [
-    "hitachi",
+    "radisson-blu",
     "al-warsan-hotel",
     "am-villa"
   ],
