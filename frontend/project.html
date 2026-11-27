@@ -1,0 +1,23 @@
+<section class="wrap project-page">
+  <header class="gallery-heading page-enter">
+    <nav class="project-breadcrumb" aria-label="Breadcrumb">
+      <a href="/portfolio">Portfolio</a><span aria-hidden="true">/</span><a href="/portfolio/{{categoryId}}">{{categoryName}}</a>
+    </nav>
+    <h1>{{projectTitle}}</h1>
+    <p class="project-location">{{projectLocation}}</p>
+  </header>
+  <div class="gallery-divider"><h2>Project gallery</h2><p>{{imageCount}} images</p></div>
+  <div class="project-views">{{projectViews}}</div>
+  <dialog class="gallery-dialog" aria-labelledby="gallery-dialog-title">
+    <div class="gallery-toolbar">
+      <h2 id="gallery-dialog-title">{{projectTitle}}</h2>
+      <button type="button" data-gallery-close autofocus aria-label="Close gallery">×</button>
+    </div>
+    <img alt="">
+    <div class="gallery-toolbar gallery-controls">
+      <button type="button" data-gallery-previous>Previous</button>
+      <p role="status" data-gallery-position></p>
+      <button type="button" data-gallery-next>Next</button>
+    </div>
+  </dialog>
+</section>

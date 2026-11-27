@@ -1,0 +1,608 @@
+{
+  "projects": [
+    {
+      "title": "Nammos Restaurant",
+      "category": "dining",
+      "location": "Amaala, Saudi Arabia",
+      "images": [
+        [
+          "nammos",
+          "Restaurant concept with sculpted ceilings and timber detailing",
+          1700,
+          850
+        ],
+        [
+          "nammos-restaurant-9-1",
+          "Nammos Restaurant, portfolio view 2",
+          498,
+          422
+        ],
+        [
+          "nammos-restaurant-9-2",
+          "Nammos Restaurant, portfolio view 3",
+          1100,
+          550
+        ],
+        [
+          "nammos-restaurant-9-3",
+          "Nammos Restaurant, portfolio view 4",
+          720,
+          360
+        ],
+        [
+          "nammos-detail",
+          "Restaurant entrance with a textured arch and olive trees",
+          990,
+          495
+        ],
+        [
+          "nammos-restaurant-11-5",
+          "Nammos Restaurant, portfolio view 6",
+          890,
+          445
+        ],
+        [
+          "nammos-restaurant-11-6",
+          "Nammos Restaurant, portfolio view 7",
+          890,
+          509
+        ]
+      ],
+      "id": "nammos-restaurant"
+    },
+    {
+      "title": "Hitachi",
+      "category": "commercial",
+      "location": "Industrial City, Saudi Arabia",
+      "images": [
+        [
+          "hitachi-office",
+          "Open-plan office with timber workstations and pendant lighting",
+          719,
+          479
+        ],
+        [
+          "hitachi-28-9",
+          "Hitachi, portfolio view 2",
+          989,
+          659
+        ],
+        [
+          "hitachi-30-11",
+          "Hitachi, portfolio view 3",
+          800,
+          533
+        ],
+        [
+          "hitachi-30-12",
+          "Hitachi, portfolio view 4",
+          890,
+          593
+        ],
+        [
+          "hitachi-30-13",
+          "Hitachi, portfolio view 5",
+          989,
+          659
+        ],
+        [
+          "hitachi-31-14",
+          "Hitachi, portfolio view 6",
+          989,
+          659
+        ],
+        [
+          "hitachi-31-15",
+          "Hitachi, portfolio view 7",
+          719,
+          479
+        ]
+      ],
+      "id": "hitachi"
+    },
+    {
+      "title": "Al Warsan Hotel",
+      "category": "hospitality",
+      "location": "Dubai, UAE",
+      "images": [
+        [
+          "al-warsan",
+          "Hotel bedroom with a dark ceiling and full-height windows",
+          1100,
+          619
+        ],
+        [
+          "al-warsan-hotel-43-0",
+          "Al Warsan Hotel, portfolio view 2",
+          1100,
+          619
+        ],
+        [
+          "al-warsan-hotel-45-2",
+          "Al Warsan Hotel, portfolio view 3",
+          960,
+          540
+        ],
+        [
+          "al-warsan-hotel-45-3",
+          "Al Warsan Hotel, portfolio view 4",
+          960,
+          540
+        ],
+        [
+          "al-warsan-hotel-45-4",
+          "Al Warsan Hotel, portfolio view 5",
+          1100,
+          619
+        ],
+        [
+          "al-warsan-hotel-46-5",
+          "Al Warsan Hotel, portfolio view 6",
+          1100,
+          619
+        ]
+      ],
+      "id": "al-warsan-hotel"
+    },
+    {
+      "title": "AM Villa",
+      "category": "residential",
+      "location": "Hyderabad, India",
+      "images": [
+        [
+          "am-villa",
+          "Villa bedroom with fluted wall panels and warm neutral finishes",
+          1100,
+          733
+        ],
+        [
+          "am-villa-54-0",
+          "AM Villa, portfolio view 2",
+          989,
+          659
+        ],
+        [
+          "am-villa-56-2",
+          "AM Villa, portfolio view 3",
+          989,
+          659
+        ],
+        [
+          "am-villa-56-3",
+          "AM Villa, portfolio view 4",
+          890,
+          593
+        ],
+        [
+          "am-villa-57-4",
+          "AM Villa, portfolio view 5",
+          890,
+          593
+        ],
+        [
+          "am-villa-57-5",
+          "AM Villa, portfolio view 6",
+          719,
+          479
+        ],
+        [
+          "am-villa-58-6",
+          "AM Villa, portfolio view 7",
+          1100,
+          733
+        ],
+        [
+          "am-villa-58-7",
+          "AM Villa, portfolio view 8",
+          567,
+          850
+        ],
+        [
+          "am-villa-59-8",
+          "AM Villa, portfolio view 9",
+          1100,
+          733
+        ],
+        [
+          "am-villa-59-9",
+          "AM Villa, portfolio view 10",
+          890,
+          593
+        ]
+      ],
+      "id": "am-villa"
+    },
+    {
+      "title": "Radisson Blu",
+      "category": "dining",
+      "location": "Tamil Nadu, India",
+      "images": [
+        [
+          "radisson",
+          "Restaurant concept with tall windows and softly lit arches",
+          719,
+          479
+        ],
+        [
+          "radisson-blu-19-1",
+          "Radisson Blu, portfolio view 2",
+          800,
+          600
+        ],
+        [
+          "radisson-blu-19-2",
+          "Radisson Blu, portfolio view 3",
+          800,
+          600
+        ],
+        [
+          "radisson-blu-19-3",
+          "Radisson Blu, portfolio view 4",
+          800,
+          600
+        ]
+      ],
+      "id": "radisson-blu"
+    },
+    {
+      "title": "Liberty Book Store",
+      "category": "commercial",
+      "location": "India",
+      "images": [
+        [
+          "liberty",
+          "Bookshop interior with layered lighting and display shelving",
+          890,
+          593
+        ],
+        [
+          "liberty-book-store-22-1",
+          "Liberty Book Store, portfolio view 2",
+          719,
+          479
+        ],
+        [
+          "liberty-book-store-22-2",
+          "Liberty Book Store, portfolio view 3",
+          567,
+          850
+        ]
+      ],
+      "id": "liberty-book-store"
+    },
+    {
+      "title": "Al NSR Café",
+      "category": "dining",
+      "location": "Saudi Arabia",
+      "images": [
+        [
+          "al-nsr",
+          "Café concept with mirrored arches and patterned seating",
+          801,
+          574
+        ],
+        [
+          "al-nsr-cafe-12-7",
+          "Al NSR Café, portfolio view 2",
+          570,
+          477
+        ],
+        [
+          "al-nsr-cafe-14-9",
+          "Al NSR Café, portfolio view 3",
+          873,
+          654
+        ],
+        [
+          "al-nsr-cafe-14-10",
+          "Al NSR Café, portfolio view 4",
+          634,
+          466
+        ]
+      ],
+      "id": "al-nsr-cafe"
+    },
+    {
+      "title": "JP Mindtree Hotel",
+      "category": "hospitality",
+      "location": "Hyderabad, India",
+      "images": [
+        [
+          "mindtree",
+          "Hotel interior with warm lighting and contemporary timber detailing",
+          989,
+          659
+        ],
+        [
+          "jp-mindtree-hotel-47-7",
+          "JP Mindtree Hotel, portfolio view 2",
+          630,
+          945
+        ],
+        [
+          "jp-mindtree-hotel-48-9",
+          "JP Mindtree Hotel, portfolio view 3",
+          700,
+          1050
+        ],
+        [
+          "jp-mindtree-hotel-49-10",
+          "JP Mindtree Hotel, portfolio view 4",
+          890,
+          593
+        ],
+        [
+          "jp-mindtree-hotel-49-11",
+          "JP Mindtree Hotel, portfolio view 5",
+          630,
+          944
+        ],
+        [
+          "jp-mindtree-hotel-50-12",
+          "JP Mindtree Hotel, portfolio view 6",
+          1100,
+          733
+        ],
+        [
+          "jp-mindtree-hotel-50-13",
+          "JP Mindtree Hotel, portfolio view 7",
+          630,
+          945
+        ],
+        [
+          "jp-mindtree-hotel-51-14",
+          "JP Mindtree Hotel, portfolio view 8",
+          1100,
+          733
+        ],
+        [
+          "jp-mindtree-hotel-51-15",
+          "JP Mindtree Hotel, portfolio view 9",
+          800,
+          533
+        ],
+        [
+          "jp-mindtree-hotel-52-16",
+          "JP Mindtree Hotel, portfolio view 10",
+          647,
+          431
+        ]
+      ],
+      "id": "jp-mindtree-hotel"
+    },
+    {
+      "id": "mam-hospital",
+      "title": "M.A.M Maternity & Children Hospital",
+      "category": "healthcare",
+      "location": "Hyderabad, India",
+      "images": [
+        [
+          "mam-hospital",
+          "Hospital reception with timber ceiling details and a planted wall",
+          989,
+          659
+        ],
+        [
+          "mam-hospital-35-0",
+          "M.A.M Maternity & Children Hospital, portfolio view 2",
+          890,
+          593
+        ],
+        [
+          "mam-hospital-37-2",
+          "M.A.M Maternity & Children Hospital, portfolio view 3",
+          1100,
+          733
+        ],
+        [
+          "mam-hospital-37-3",
+          "M.A.M Maternity & Children Hospital, portfolio view 4",
+          1100,
+          733
+        ],
+        [
+          "mam-hospital-37-4",
+          "M.A.M Maternity & Children Hospital, portfolio view 5",
+          1100,
+          733
+        ],
+        [
+          "mam-hospital-38-5",
+          "M.A.M Maternity & Children Hospital, portfolio view 6",
+          989,
+          659
+        ],
+        [
+          "mam-hospital-38-6",
+          "M.A.M Maternity & Children Hospital, portfolio view 7",
+          989,
+          659
+        ]
+      ]
+    },
+    {
+      "id": "gymnasium-and-workout-rooms",
+      "title": "New Gymnasium & Workout Rooms",
+      "category": "sports",
+      "location": "Harvey, Illinois, USA",
+      "images": [
+        [
+          "gymnasium",
+          "Indoor basketball court with hardwood flooring and bleacher seating",
+          890,
+          593
+        ],
+        [
+          "gymnasium-and-workout-rooms-23-3",
+          "New Gymnasium & Workout Rooms, portfolio view 2",
+          989,
+          659
+        ],
+        [
+          "gymnasium-and-workout-rooms-25-5",
+          "New Gymnasium & Workout Rooms, portfolio view 3",
+          800,
+          533
+        ],
+        [
+          "gymnasium-and-workout-rooms-26-6",
+          "New Gymnasium & Workout Rooms, portfolio view 4",
+          989,
+          659
+        ],
+        [
+          "gymnasium-and-workout-rooms-27-7",
+          "New Gymnasium & Workout Rooms, portfolio view 5",
+          890,
+          593
+        ],
+        [
+          "gymnasium-and-workout-rooms-27-8",
+          "New Gymnasium & Workout Rooms, portfolio view 6",
+          1100,
+          733
+        ]
+      ]
+    }
+  ],
+  "categories": {
+    "dining": "Restaurants & cafés",
+    "commercial": "Commercial",
+    "hospitality": "Hotels & hospitality",
+    "healthcare": "Healthcare",
+    "sports": "Sports & recreation",
+    "residential": "Residential"
+  },
+  "heroIntro": "Concepto designs and fits out restaurants, workplaces, hotels, healthcare and sports facilities, and private homes. We coordinate each project from first concept to handover.",
+  "ceoName": "Safwan Ali Khan",
+  "ceoRole": "Chief Executive Officer",
+  "ceoPortrait": "assets/safwan.webp",
+  "phone": "+973 3666 9600",
+  "email": "conceptodesignbh@gmail.com",
+  "addressLine": "Financial Harbour East Tower, 34th Floor",
+  "addressCity": "Manama, Kingdom of Bahrain",
+  "legal": "Concepto for Interior Design W.L.L. · C.R. No. 202662-1",
+  "ceoMessage": [
+    "“Beyond beautiful spaces, we build trust, relationships and experiences.",
+    "A great company begins with a happy team, grows through satisfied clients, and earns its reputation through exceptional design.”"
+  ],
+  "services": [
+    {
+      "title": "Concept & space planning",
+      "description": "We start with the site, the brief and how the space needs to operate. That work sets the layout, circulation and design direction.",
+      "image": "am-villa",
+      "imageAlt": "Villa bedroom showing the furniture layout"
+    },
+    {
+      "title": "Interior design & visualisation",
+      "description": "We develop materials, finishes, lighting and working drawings, with 3D views to help you make decisions before site work starts.",
+      "image": "al-warsan",
+      "imageAlt": "Hotel bedroom with a restrained material palette"
+    },
+    {
+      "title": "Fit-out & joinery",
+      "description": "We coordinate site works and made-to-measure joinery together, with the scope, budget and programme agreed up front.",
+      "image": "liberty",
+      "imageAlt": "Bookshop with bespoke shelving"
+    },
+    {
+      "title": "Handover & aftercare",
+      "description": "We carry out final checks, close out the work and provide practical support after opening.",
+      "image": "nammos-detail",
+      "imageAlt": "Restaurant entrance with a textured arch"
+    }
+  ],
+  "clients": [
+    {
+      "logo": "assets/client-hitachi.png",
+      "name": "Hitachi"
+    },
+    {
+      "logo": "assets/client-gs.png",
+      "name": "GS E&C"
+    },
+    {
+      "logo": "assets/client-abb.png",
+      "name": "ABB"
+    },
+    {
+      "logo": "assets/client-sak.png",
+      "name": "SAK E&A"
+    },
+    {
+      "logo": "assets/client-citcd.png",
+      "name": "Center for Islamic Teachings and Community Development"
+    },
+    {
+      "logo": "assets/client-oak.png",
+      "name": "Oak"
+    },
+    {
+      "logo": "assets/client-doosan.png",
+      "name": "Doosan Heavy Industries & Construction"
+    },
+    {
+      "logo": "assets/client-al-madani.png",
+      "name": "Al Madani Engineering Consultancy"
+    }
+  ],
+  "heroTitleFirst": "It starts with",
+  "heroTitleSecond": "a concept",
+  "heroPlace": "Manama, Kingdom of Bahrain",
+  "workIntro": "Browse interiors from the Concepto portfolio, from restaurants and workplaces to healthcare, sports and private homes.",
+  "servicesHeadingFirst": "From first sketch",
+  "servicesHeadingSecond": "to handover.",
+  "servicesIntro": "Work with us on a single stage or bring the whole project under one coordinated scope.",
+  "ceoHeadingFirst": "Creating happiness through",
+  "ceoHeadingSecond": "people, purpose and design.",
+  "contactHeadingFirst": "Tell us about",
+  "contactHeadingSecond": "your space.",
+  "pageTitle": "Concepto® — Interior Design & Fit-Out in Bahrain",
+  "pageDescription": "Concepto is a Bahrain interior design, fit-out and joinery studio. Explore selected projects and get in touch about your space.",
+  "aboutTitle": "Spaces that work as well as they look.",
+  "aboutIntro": "Concepto is a Bahrain-based interior design and fit-out company. We coordinate design, drawings, finishes, joinery and site delivery under one agreed scope, with one point of contact from the first meeting to handover.",
+  "mission": "To design and build restaurants and commercial spaces in Bahrain that work as well as they look, with an agreed scope, budget and opening date.",
+  "vision": "To be the studio Bahrain’s restaurateurs and businesses call for spaces that open on time and are remembered for years.",
+  "contactIntro": "Share the type of space, its location, and when you plan to open or move in.",
+  "process": [
+    {
+      "title": "Brief",
+      "description": "Confirm the site, scope and priorities."
+    },
+    {
+      "title": "Concept",
+      "description": "Agree the design direction, layout and budget."
+    },
+    {
+      "title": "Design development",
+      "description": "Develop drawings and finishes for approval."
+    },
+    {
+      "title": "Fit-out",
+      "description": "Coordinate production, joinery and site work."
+    },
+    {
+      "title": "Handover",
+      "description": "Complete final checks, close-out and delivery."
+    }
+  ],
+  "welcomeImage": "welcome-villa",
+  "featuredProjectIds": [
+    "hitachi",
+    "al-warsan-hotel",
+    "am-villa"
+  ],
+  "welcomeAlt": "Nighttime architectural render of a villa with a symmetrical, warmly lit façade.",
+  "films": [
+    {
+      "projectId": "mam-hospital",
+      "clip": "mam-hospital-film",
+      "orientation": "landscape"
+    },
+    {
+      "projectId": "am-villa",
+      "clip": "am-villa-film",
+      "orientation": "portrait"
+    }
+  ]
+}
